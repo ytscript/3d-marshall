@@ -4,7 +4,7 @@ Scroll ile kontrol edilen bir canvas image sequence. Kulaklık, sayfa kaydırıl
 
 ![Önizleme](docs/preview.png)
 
-**Canlı demo:** `https://<kullanıcı-adı>.github.io/<repo-adı>/`
+**Canlı demo:** https://ytscript.github.io/3d-marshall/
 
 > Ticari olmayan bir portfolyo demosudur. Marshall ile bir bağlantısı yoktur; Marshall adı ve logosu sahibine aittir. Ürün görselleri yapay zekâ ile üretilmiş bir videodan alınmıştır, metinler ve teknik değerler temsilidir.
 
@@ -58,5 +58,5 @@ Ardından http://localhost:3000 adresini aç.
 ## GitHub Pages'e yayınlama
 
 1. Repoyu GitHub'a gönder (`main` dalı).
-2. **Settings → Pages → Build and deployment → Source** ayarını **GitHub Actions** yap.
-3. Her push'ta [.github/workflows/deploy.yml](.github/workflows/deploy.yml) statik siteyi derleyip yayınlar. Repo adı `basePath` olarak otomatik ayarlanır.
+2. **Settings → Pages → Build and deployment → Source** ayarını **GitHub Actions** yap. "Deploy from a branch" seçili kalırsa Next.js derlenmez, repo olduğu gibi yayınlanır.
+3. Her push'ta [.github/workflows/deploy.yml](.github/workflows/deploy.yml) statik siteyi derleyip yayınlar. Repo adı `basePath` olarak otomatik ayarlanır. Workflow'u elle çalıştırmak için: **Actions → Deploy to GitHub Pages → Run workflow**.
